@@ -385,10 +385,12 @@ p { margin: 0 0 1em; }
 .gift-list b { color: var(--ink); }
 .gift-form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; max-width: 540px; }
 .gift-form > label { display: block; font: 600 .8rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-.gift-row { display: flex; gap: 10px; }
-.gift-row input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 28px; padding: 11px 18px; }
+.gift-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.gift-deal { margin: 0 0 18px; font-size: .97rem; color: var(--muted); }
+.gift-deal b { display: block; margin-bottom: 4px; font: 600 1.15rem/1.35 var(--serif); color: var(--ink); }
+.gift-row input { flex: 1 1 220px; min-width: 0; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--line); border-radius: 28px; padding: 11px 18px; }
 .gift-row input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--glow); }
-.gift-row .btn { border: 0; font: 700 1rem var(--sans); cursor: pointer; white-space: nowrap; }
+.gift-row .btn { flex: 1 0 auto; border: 0; font: 700 1rem var(--sans); cursor: pointer; white-space: nowrap; }
 .gift-form .gift-check { display: flex; gap: 10px; align-items: flex-start; margin: 16px 0 0; font: 400 .92rem/1.5 var(--sans); letter-spacing: 0; text-transform: none; color: var(--ink); cursor: pointer; }
 .gift-check input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--primary); flex: none; }
 .gift-note { margin: 14px 0 0; font-size: .85rem; color: var(--muted); }
@@ -403,6 +405,7 @@ p { margin: 0 0 1em; }
 }
 @media (max-width: 560px) {
   .gift-row { flex-direction: column; }
+  .gift-row input { flex: none; }
   .gift-form { padding: 20px; }
 }
 

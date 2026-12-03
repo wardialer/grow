@@ -52,20 +52,18 @@
       </ul>
 
       <form class="gift-form" action="https://9f84d9c0.sibforms.com/serve/MUIFAMpXHsdlmi1AAzIPVDGcUXDuQOb90LDmLdvEMBtGKHsqrK5x8IvY4M5TQhjuk9XvYIHtQnmBRsYtiw6EXlbDaDSR-GkZ5k2SLx1wRGmKqqHA3pK3Wblq7FA5HW27U2ne7tM2i0ladIkps1xVMmaoRfra7cjkhiM0AtDZ6MCl1mWIE1TBVth7zHuTgQcP-VnTiRb2n46qWzbuRQ==" method="post">
+        <p class="gift-deal"><b>Sign up for Grow's updates and get the workbook as a gift.</b> We'll write to you when the app launches on 1 January, and then at most once a month. You can unsubscribe at any time, in one click.</p>
         <label for="gift-email">Your email</label>
         <div class="gift-row">
           <input id="gift-email" type="email" name="EMAIL" autocomplete="email" placeholder="name@example.com" required>
-          <button class="btn" type="submit">Send it to me</button>
+          <button class="btn" type="submit">Sign me up and send the workbook</button>
         </div>
-        <label class="gift-check">
-          <input type="checkbox" name="UPDATES" value="1">
-          <span>Also write to me when the Grow app comes out (from 1 January) and when there's news. Few emails, and you can unsubscribe at any time. (Optional: you'll get the workbook either way.)</span>
-        </label>
+        <input type="hidden" name="UPDATES" value="1">
         <!-- Against bots: a hidden field that people leave empty. -->
         <input class="gift-trap" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="locale" value="en">
         <input type="hidden" name="html_type" value="simple">
-        <p class="gift-note">First we'll send you an email to confirm your address: as soon as you confirm, the workbook arrives. Brevo handles the data for us; read the <a href="../privacy/#email">privacy policy</a>.</p>
+        <p class="gift-note">First we'll send you an email to confirm your sign-up: as soon as you confirm, the workbook arrives. Brevo handles the data for us; read the <a href="../privacy/#email">privacy policy</a>.</p>
       </form>
     </div>
 
