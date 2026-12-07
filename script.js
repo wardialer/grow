@@ -20,7 +20,8 @@ const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
-// Il passo di oggi: "L'ho fatto" → "Fatto oggi" con "Annulla" (D74).
+// Il check della sera: "Fatto" ↔ "✓ Fatto" con "Annulla" (D276). Parte già
+// fatto, come nell'app quando si scrivono le due righe (D275).
 const step = document.querySelector('[data-step]');
 if (step) {
   const doBtn = step.querySelector('[data-step-do]');

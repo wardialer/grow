@@ -436,3 +436,7 @@ p { margin: 0 0 1em; }
   .stages span { font-size: .55rem; letter-spacing: .02em; }
   .stages b { font-size: 1rem; }
 }
+
+.mood-card .step-actions { margin-top: 4px; }
+.mood-card .step-actions .app-btn { width: 100%; }
+.step-actions .app-btn[hidden] { display: none; }
