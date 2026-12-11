@@ -20,19 +20,17 @@ const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
-// Il check della sera: "Fatto" ↔ "✓ Fatto" con "Annulla" (D276). Parte già
-// fatto, come nell'app quando si scrivono le due righe (D275).
-const step = document.querySelector('[data-step]');
-if (step) {
-  const doBtn = step.querySelector('[data-step-do]');
-  const done = step.querySelector('[data-step-done]');
-  const toggle = (isDone) => {
-    doBtn.hidden = isDone;
-    done.hidden = !isDone;
-    (isDone ? done.querySelector('button') : doBtn).focus();
-  };
-  doBtn.addEventListener('click', () => toggle(true));
-  step.querySelector('[data-step-undo]').addEventListener('click', () => toggle(false));
+// Il check della sera: "Fatto" è un pulsante con il cerchio a destra; fatto,
+// lo stesso pulsante arancio con il cerchio pieno dice "Annulla" e un tocco
+// toglie la spunta (D294). Parte già fatto.
+const stepBtn = document.querySelector('[data-step-toggle]');
+if (stepBtn) {
+  const label = stepBtn.querySelector('[data-step-label]');
+  stepBtn.addEventListener('click', () => {
+    const done = stepBtn.getAttribute('aria-pressed') !== 'true';
+    stepBtn.setAttribute('aria-pressed', String(done));
+    label.textContent = done ? stepBtn.dataset.undo : stepBtn.dataset.do;
+  });
 }
 
 // Il check serale: una sola faccina selezionata.

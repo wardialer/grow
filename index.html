@@ -69,7 +69,7 @@
               <img class="app-plant" src="./assets/plants/home-tomato.png" alt="" width="200" height="190">
               <p class="app-muted">Doing the things I put off · 12&nbsp;of&nbsp;30&nbsp;steps</p>
             </div>
-            <p class="app-label center-label">Today's story</p>
+            <p class="app-label">Today's story</p>
             <p class="app-story-title">The tortoise and the hare</p>
             <p class="app-source">Aesop</p>
             <p class="app-body">The hare laughed at the tortoise for being so slow. The tortoise challenged her to a race. The hare shot off like lightning, turned around, saw the tortoise far, far behind and thought she could rest a little under a tree. She fell asleep.</p>
@@ -195,12 +195,11 @@
             I took the long way home. Ten more minutes, but I needed them.
           </div>
           <div class="step-actions" data-step>
-            <button type="button" class="app-btn" data-step-do hidden>Done</button>
-            <span class="step-done" data-step-done>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12.5l2.7 2.7L16 9.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Done
-              <button type="button" class="text-btn" data-step-undo>Undo</button>
-            </span>
+            <button type="button" class="app-btn done-btn" data-step-toggle aria-pressed="true" data-do="Done" data-undo="Undo">
+              <span data-step-label>Undo</span>
+              <svg class="circle-empty" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              <svg class="circle-full" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.8 12.4l2.8 2.8L16.3 9.6" fill="none" stroke="var(--surface)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
           </div>
         </figure>
       </div>
@@ -224,7 +223,7 @@
 <circle cx="30" cy="44" r="3" style="fill:var(--d)"/>
 </svg>Your journey</p>
       <h2 class="center reveal">Eighteen goals,<br><em>start with yours</em></h2>
-      <p class="center lead narrow reveal">Six areas, three goals each. Choose on your own, or answer 18 short statements (about three minutes) and Grow suggests where to start. Each goal is a journey of 30 small steps.</p>
+      <p class="center lead narrow reveal">Six areas, three goals each. Choose on your own, or answer 18 short statements and Grow suggests where to start. Each goal is a journey of 30 small steps.</p>
       <ul class="areas">
         <li class="area reveal" style="--m:var(--calma)"><svg class="ill" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
 <path d="M48 20 C59 31 61 50 48 66 C35 50 37 31 48 20 Z" style="fill:var(--m)"/>
@@ -280,7 +279,7 @@
       <div class="journey-grid">
         <ol class="milestones reveal">
           <li><b>1</b><span><strong>One step at a time.</strong> Every day you open Grow is a day of your journey, with a new story. When you tap “Done” on your small step in the evening, your plant grows by one step. A skipped day doesn't break anything.</span></li>
-          <li><b>5</b><span><strong>Every five days, a stage.</strong> A short check-in on how it's going with your goal, and a new exercise unlocks in the mind gym.</span></li>
+          <li><b>5</b><span><strong>Every five days, a new exercise.</strong> It unlocks in the mind gym, and it stays yours.</span></li>
           <li><b>30</b><span><strong>At step 30, the plant is complete.</strong> A moment to look back, a few lines if you like, and you choose what comes next.</span></li>
         </ol>
         <figure class="garden reveal">
@@ -300,7 +299,7 @@
         <div class="feature reveal">
           <div class="feature-icon" aria-hidden="true">150</div>
           <h3>Mind gym</h3>
-          <p>Short exercises to do whenever you like. One unlocks when you choose a goal and one at the end of every stage, and they stay yours.</p>
+          <p>Short exercises to do whenever you like. One unlocks when you choose a goal and one every five days, and they stay yours.</p>
         </div>
         <div class="feature reveal">
           <div class="badge-row">
@@ -416,10 +415,10 @@
         <div class="plan reveal">
           <p class="plan-name">Free</p>
           <p class="plan-price">€0</p>
-          <p class="plan-sub">Your first 30 days, with your first goal.</p>
+          <p class="plan-sub">Your first 30 days.</p>
           <ul>
             <li>A story, a question and a small step every day</li>
-            <li>Evening check-in and stage check-ins</li>
+            <li>Evening check-in</li>
             <li>Mind gym exercises, unlocked along the way</li>
             <li>Garden, badges and calendar</li>
             <li>Reminders, backup, app lock and help numbers</li>
